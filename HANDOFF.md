@@ -146,11 +146,13 @@ Later: a **second** email when photos/video/music are actually posted.
 
 ## Pending / next work
 
-1. **Music album** — live on SoundCloud via site short link (no subdomain for now):
+1. **Music album** — live on SoundCloud (no subdomain for now):
    - Album: [Khayali Doctor (Original Theatre Soundtrack)](https://on.soundcloud.com/N6df3jBRh97wBOnuYy)
-   - **https://dramaticdesi.com/music/** → redirects to SoundCloud (`music/index.html`)
+   - **Distribute:** `https://dramaticdesi.com/shows/khayali-doctor/music/` → SoundCloud  
+     (`shows/khayali-doctor/music/index.html`)
+   - **Short alias:** `https://dramaticdesi.com/music/` → that per-show path (points at “latest”)
    - Archive page: Soundtrack section + Listen button
-   - Optional later: Hover forward `music.dramaticdesi.com` → `/music/` or SoundCloud  
+   - Optional later: Hover `music.dramaticdesi.com` → per-show path or `/music/`
 2. **Send** patron-update-4 via MailerLite if not already sent.
 3. **Sponsors** — names → `past.sponsors` in `content.js`; hide section until then (optional).  
 4. **Photos** on archive (and maybe home); may retweak section order.  
