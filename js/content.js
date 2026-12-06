@@ -42,6 +42,10 @@ window.DRAMATIC_DESI = {
     videoTitle: "Post-show reactions",
     castPage: "assets/khayali-doctor-cast-crew.jpg",
     programPdf: "assets/khayali-doctor-program.pdf",
+    musicUrl: "https://on.soundcloud.com/N6df3jBRh97wBOnuYy",
+    musicTitle: "Khayali Doctor (Original Theatre Soundtrack)",
+    /** Site short link (also use for Hover subdomain forward target if preferred) */
+    musicShortPath: "music/",
     /** Set to HTML string(s) when ready, e.g. ["Thank you to …"] */
     sponsors: null,
     year: 2026,

@@ -94,6 +94,14 @@
     }
   });
 
+  document.querySelectorAll("[data-bind-music]").forEach((el) => {
+    if (past && past.musicUrl) {
+      el.setAttribute("href", past.musicUrl);
+      el.setAttribute("target", "_blank");
+      el.setAttribute("rel", "noopener noreferrer");
+    }
+  });
+
   document.querySelectorAll("[data-bind-cast-page]").forEach((el) => {
     if (past && past.castPage) {
       el.setAttribute("src", assetHref(past.castPage));

@@ -579,6 +579,12 @@ a:hover {
   margin: 0;
 }
 
+.archive__short-link {
+  margin: 0.85rem 0 0;
+  font-size: 0.92rem;
+  color: var(--ink-muted);
+}
+
 .archive__body {
   margin: 0;
 }

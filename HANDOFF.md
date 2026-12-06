@@ -146,10 +146,13 @@ Later: a **second** email when photos/video/music are actually posted.
 
 ## Pending / next work
 
-1. **Music album** — Sanjay has album ready (SoundCloud). Prefer a short link:
-   - **Best for subdomain:** Hover DNS → **URL Forwarding** on e.g. `music.dramaticdesi.com` → SoundCloud album URL (301/302). GitHub Pages cannot own a second subdomain redirect by itself.
-   - **Also easy on site:** `dramaticdesi.com/music` → tiny HTML meta/JS redirect (works once SoundCloud URL is known).
-   - Need from Sanjay: final SoundCloud URL + preferred subdomain (`music`?).
+1. **Music album** — live on SoundCloud:
+   - Album: [Khayali Doctor (Original Theatre Soundtrack)](https://on.soundcloud.com/N6df3jBRh97wBOnuYy)
+   - Site short link: **https://dramaticdesi.com/music/** → redirects to SoundCloud (`music/index.html`)
+   - Archive page has a Soundtrack section + Listen button
+   - **Subdomain (Sanjay in Hover):** Forwards → create forward  
+     `music.dramaticdesi.com` → `https://on.soundcloud.com/N6df3jBRh97wBOnuYy`  
+     (or forward the subdomain to `https://dramaticdesi.com/music/` if you prefer one place to update later)
 2. **Send** patron-update-4 via MailerLite if not already sent.  
 3. **Sponsors** — names → `past.sponsors` in `content.js`; hide section until then (optional).  
 4. **Photos** on archive (and maybe home); may retweak section order.  
