@@ -5,6 +5,8 @@ Marketing site for **Dramatic Desi** — theatre and short film rooted in the So
 - Home: brand hero + **Coming soon** + past productions
 - Archive: [`shows/khayali-doctor.html`](shows/khayali-doctor.html) (*Khayali Doctor*, Nov 13, 2026) with post-show video
 
+**New session / agent?** Start with [`HANDOFF.md`](HANDOFF.md) (status, uncommitted files, deploy, emails, pending work).
+
 ## Local preview
 
 Open `index.html` in a browser, or from this folder:
