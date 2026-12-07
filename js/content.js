@@ -52,7 +52,7 @@ window.DRAMATIC_DESI = {
     photosUrl: "https://photos.app.goo.gl/f9ajQnp8G8wwkBQj6",
     photosPath: "shows/khayali-doctor/photos/",
     photosShortPath: "photos/",
-    /** Night in order — add Bow when URL is confirmed */
+    /** Night in show order */
     photosNight: [
       {
         label: "Pre-show",
@@ -63,12 +63,12 @@ window.DRAMATIC_DESI = {
       { label: "Act 3", url: "https://photos.app.goo.gl/gFUNcuMCVKKW1B7K6" },
       { label: "Act 4", url: "https://photos.app.goo.gl/7aCbABPrsTEt2yPX9" },
       { label: "Act 5", url: "https://photos.app.goo.gl/yiv666CtJPCuuW1j6" },
+      { label: "Bow", url: "https://photos.app.goo.gl/1WeGcDSGbPgKVyL69" },
       {
         label: "Post-show",
         url: "https://photos.app.goo.gl/nSWuQj1DZ3snDknP6",
       },
     ],
-    /** Smaller / specialty sets — add Bow when URL is confirmed */
     photosExtras: [
       {
         label: "Press",
