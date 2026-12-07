@@ -80,8 +80,8 @@
             />
           </figure>
 
-          <div class="archive__section" data-reveal>
-            <h2>Watch, listen &amp; look</h2>
+          <div class="archive__section archive__video" data-reveal>
+            <h2 data-bind="videoTitle">Post-show reactions</h2>
             <div class="archive__video-frame">
               <iframe
                 data-bind-video-embed
@@ -98,31 +98,55 @@
                 href="https://youtu.be/Oib6QIX5sQo"
                 target="_blank"
                 rel="noopener noreferrer"
-                >Reactions on YouTube</a
+                >Watch on YouTube</a
               >
-              <span aria-hidden="true"> · </span>
+            </p>
+          </div>
+
+          <div class="archive__section" data-reveal>
+            <h2>Photos</h2>
+            <p class="archive__program-lead">
+              Browse the night — full album first, or jump to a moment.
+            </p>
+            <p class="archive__program">
               <a
-                data-bind-music
-                href="https://on.soundcloud.com/N6df3jBRh97wBOnuYy"
-                target="_blank"
-                rel="noopener noreferrer"
-                >Soundtrack</a
-              >
-              <span aria-hidden="true"> · </span>
-              <a
+                class="btn btn--primary"
                 data-bind-photos
                 href="https://photos.app.goo.gl/f9ajQnp8G8wwkBQj6"
                 target="_blank"
                 rel="noopener noreferrer"
-                >Full photo album</a
+                >View full album</a
               >
             </p>
             <div data-bind-html="photos"></div>
             <p class="archive__short-link">
-              Short links:
-              <a href="khayali-doctor/photos/">…/photos</a>
-              <span aria-hidden="true"> · </span>
-              <a href="khayali-doctor/music/">…/music</a>
+              Short link:
+              <a href="khayali-doctor/photos/"
+                >dramaticdesi.com/shows/khayali-doctor/photos</a
+              >
+            </p>
+          </div>
+
+          <div class="archive__section" data-reveal>
+            <h2>Soundtrack</h2>
+            <p class="archive__program-lead">
+              Listen to the original theatre soundtrack on SoundCloud.
+            </p>
+            <p class="archive__program">
+              <a
+                class="btn btn--primary"
+                data-bind-music
+                href="https://on.soundcloud.com/N6df3jBRh97wBOnuYy"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Listen on SoundCloud</a
+              >
+            </p>
+            <p class="archive__short-link">
+              Short link:
+              <a href="khayali-doctor/music/"
+                >dramaticdesi.com/shows/khayali-doctor/music</a
+              >
             </p>
           </div>
 

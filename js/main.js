@@ -58,25 +58,27 @@
 
   const photosEl = document.querySelector('[data-bind-html="photos"]');
   if (photosEl && past) {
-    const linkList = (items) =>
-      `<ul class="archive__photo-list">${items
+    const linkRow = (items) =>
+      `<p class="archive__photo-row">${items
         .map(
-          (item) =>
-            `<li><a href="${escapeHtml(
+          (item, i) =>
+            `${
+              i ? '<span class="archive__photo-sep" aria-hidden="true"> · </span>' : ""
+            }<a href="${escapeHtml(
               item.url
             )}" target="_blank" rel="noopener noreferrer">${escapeHtml(
               item.label
-            )}</a></li>`
+            )}</a>`
         )
-        .join("")}</ul>`;
+        .join("")}</p>`;
     const blocks = [];
     if (Array.isArray(past.photosNight) && past.photosNight.length) {
       blocks.push('<h3 class="archive__subhead">By act</h3>');
-      blocks.push(linkList(past.photosNight));
+      blocks.push(linkRow(past.photosNight));
     }
     if (Array.isArray(past.photosExtras) && past.photosExtras.length) {
       blocks.push('<h3 class="archive__subhead">Extras</h3>');
-      blocks.push(linkList(past.photosExtras));
+      blocks.push(linkRow(past.photosExtras));
     }
     photosEl.innerHTML = blocks.join("");
   }

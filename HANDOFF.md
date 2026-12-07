@@ -46,10 +46,12 @@ Night was a **fully packed house** (internally ~454/477 tickets — **do not** p
 ### Archive sections (live order)
 
 1. Title + tagline + date/venue + poster  
-2. **Watch, listen & look** — reactions video, soundtrack + photo album links, act/extras lists  
-3. **Cast, crew & program** — PDF download; cast booklet page in a closed `<details>`  
-4. **Sponsors** — hidden until `past.sponsors` is set  
-5. **About the play** — synopsis + credit  
+2. **Post-show reactions** — YouTube embed  
+3. **Photos** — full album + By act / Extras link rows  
+4. **Soundtrack** — SoundCloud  
+5. **Cast, crew & program** — PDF; cast page in closed `<details>`  
+6. **Sponsors** — hidden until `past.sponsors` is set  
+7. **About the play** — synopsis + credit  
 
 **Agreed:** can retweak further when fuller show video lands.
 
