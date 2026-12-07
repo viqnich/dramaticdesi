@@ -59,16 +59,19 @@ window.DRAMATIC_DESI = {
       { label: "Act 3", url: "https://photos.app.goo.gl/gFUNcuMCVKKW1B7K6" },
       { label: "Act 4", url: "https://photos.app.goo.gl/7aCbABPrsTEt2yPX9" },
       { label: "Act 5", url: "https://photos.app.goo.gl/yiv666CtJPCuuW1j6" },
-      { label: "Bow", url: "https://photos.app.goo.gl/1WeGcDSGbPgKVyL69" },
     ],
     photosExtras: [
       {
-        label: "Best of",
+        label: "Highlights",
         url: "https://photos.app.goo.gl/DyDr7KfRQE1yXbRY8",
       },
       {
         label: "Pre-show",
         url: "https://photos.app.goo.gl/x3TMxHzemKcEBpSt9",
+      },
+      {
+        label: "Bow",
+        url: "https://photos.app.goo.gl/1WeGcDSGbPgKVyL69",
       },
       {
         label: "Post-show",
