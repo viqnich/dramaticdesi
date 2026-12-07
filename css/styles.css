@@ -572,8 +572,8 @@ a:hover {
 
 .archive__cast-img {
   display: block;
-  width: 11rem;
-  max-width: 42vw;
+  width: 16rem;
+  max-width: 55vw;
   height: auto;
   border-radius: 2px;
   transition: width 0.2s ease;
