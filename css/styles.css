@@ -528,29 +528,6 @@ a:hover {
   font-weight: 500;
 }
 
-.archive__details {
-  margin: 1.25rem 0 0;
-}
-
-.archive__details summary {
-  cursor: pointer;
-  font-weight: 600;
-  color: var(--ink);
-  list-style-position: outside;
-}
-
-.archive__details summary:hover {
-  color: var(--crimson-deep);
-}
-
-.archive__details[open] summary {
-  margin-bottom: 1rem;
-}
-
-.archive__details .archive__booklet-page {
-  margin-top: 0;
-}
-
 .archive__poster img {
   width: 100%;
   height: auto;
@@ -558,17 +535,79 @@ a:hover {
   border-radius: 2px;
 }
 
-.archive__booklet-page {
-  margin: 0;
+.archive__cast {
+  margin: 1.35rem 0 0;
+}
+
+.archive__cast-summary {
+  display: block;
+  cursor: zoom-in;
+  list-style: none;
+}
+
+.archive__cast-summary::-webkit-details-marker {
+  display: none;
+}
+
+.archive__cast[open] .archive__cast-summary {
+  cursor: zoom-out;
+}
+
+.archive__cast-frame {
+  position: relative;
+  display: inline-block;
+  max-width: 100%;
+  border-radius: 2px;
+  box-shadow: 0 10px 28px rgba(26, 22, 20, 0.14);
+  outline: 2px solid transparent;
+  outline-offset: 3px;
+  transition: outline-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.archive__cast-summary:hover .archive__cast-frame,
+.archive__cast-summary:focus-visible .archive__cast-frame {
+  outline-color: var(--brass);
+  box-shadow: 0 14px 36px rgba(26, 22, 20, 0.18);
+}
+
+.archive__cast-img {
+  display: block;
+  width: 11rem;
+  max-width: 42vw;
+  height: auto;
+  border-radius: 2px;
+  transition: width 0.2s ease;
+}
+
+.archive__cast[open] .archive__cast-img {
+  width: min(100%, 36rem);
   max-width: 100%;
 }
 
-.archive__booklet-page img {
-  width: 100%;
-  height: auto;
-  display: block;
+.archive__cast-badge {
+  position: absolute;
+  left: 50%;
+  bottom: 0.65rem;
+  transform: translateX(-50%);
+  padding: 0.4rem 0.7rem;
   border-radius: 2px;
-  box-shadow: 0 12px 40px rgba(26, 22, 20, 0.12);
+  background: var(--crimson);
+  color: #f7f5f2;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  pointer-events: none;
+  box-shadow: 0 4px 14px rgba(26, 22, 20, 0.25);
+}
+
+.archive__cast-badge--collapse,
+.archive__cast[open] .archive__cast-badge--expand {
+  display: none;
+}
+
+.archive__cast[open] .archive__cast-badge--collapse {
+  display: block;
 }
 
 .archive__video-frame {
