@@ -52,31 +52,31 @@ window.DRAMATIC_DESI = {
     photosUrl: "https://photos.app.goo.gl/f9ajQnp8G8wwkBQj6",
     photosPath: "shows/khayali-doctor/photos/",
     photosShortPath: "photos/",
-    /** Night in show order */
+    /** Performance in show order */
     photosNight: [
-      {
-        label: "Pre-show",
-        url: "https://photos.app.goo.gl/x3TMxHzemKcEBpSt9",
-      },
       { label: "Act 1", url: "https://photos.app.goo.gl/19D3i8DdN3quMbd48" },
       { label: "Act 2", url: "https://photos.app.goo.gl/DfGXtnb3R6E1Ua3Y8" },
       { label: "Act 3", url: "https://photos.app.goo.gl/gFUNcuMCVKKW1B7K6" },
       { label: "Act 4", url: "https://photos.app.goo.gl/7aCbABPrsTEt2yPX9" },
       { label: "Act 5", url: "https://photos.app.goo.gl/yiv666CtJPCuuW1j6" },
       { label: "Bow", url: "https://photos.app.goo.gl/1WeGcDSGbPgKVyL69" },
+    ],
+    photosExtras: [
+      {
+        label: "Best of",
+        url: "https://photos.app.goo.gl/DyDr7KfRQE1yXbRY8",
+      },
+      {
+        label: "Pre-show",
+        url: "https://photos.app.goo.gl/x3TMxHzemKcEBpSt9",
+      },
       {
         label: "Post-show",
         url: "https://photos.app.goo.gl/nSWuQj1DZ3snDknP6",
       },
-    ],
-    photosExtras: [
       {
         label: "Press",
         url: "https://photos.app.goo.gl/ijwT8TKDs759dy5F9",
-      },
-      {
-        label: "Samples",
-        url: "https://photos.app.goo.gl/DyDr7KfRQE1yXbRY8",
       },
     ],
     /** Set to HTML string(s) when ready, e.g. ["Thank you to …"] */
