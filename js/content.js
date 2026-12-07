@@ -68,8 +68,12 @@ window.DRAMATIC_DESI = {
         url: "https://photos.app.goo.gl/nSWuQj1DZ3snDknP6",
       },
     ],
-    /** Smaller / specialty sets — add Press when URL is confirmed */
+    /** Smaller / specialty sets — add Bow when URL is confirmed */
     photosExtras: [
+      {
+        label: "Press",
+        url: "https://photos.app.goo.gl/ijwT8TKDs759dy5F9",
+      },
       {
         label: "Samples",
         url: "https://photos.app.goo.gl/DyDr7KfRQE1yXbRY8",

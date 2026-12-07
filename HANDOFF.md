@@ -154,7 +154,7 @@ Later: a **second** email when photos/video/music are actually posted.
    - **Distribute:** `https://dramaticdesi.com/shows/khayali-doctor/photos/` → full album  
    - Alias: `https://dramaticdesi.com/photos/`
    - Data in `past.photosUrl` / `photosNight` / `photosExtras` in `content.js`
-   - Still need correct unique URLs for **Bow** and **Press** (omitted for now)  
+   - Still need correct unique URL for **Bow** (omitted for now)  
 3. **Send** patron-update-4 via MailerLite if not already sent.  
 4. **Sponsors** — names → `past.sponsors` in `content.js`; hide section until then (optional).  
 5. **Show video** + media follow-up email when ready.  
