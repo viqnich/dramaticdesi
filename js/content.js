@@ -43,7 +43,7 @@ window.DRAMATIC_DESI = {
     castPage: "assets/khayali-doctor-cast-crew.jpg",
     programPdf: "assets/khayali-doctor-program.pdf",
     musicUrl: "https://on.soundcloud.com/N6df3jBRh97wBOnuYy",
-    musicTitle: "Khayali Doctor (Original Theatre Soundtrack)",
+    musicTitle: "Khayali Doctor (Theatre Soundtrack)",
     /** Canonical site path to distribute (stable per show) */
     musicPath: "shows/khayali-doctor/music/",
     /** Short alias → latest soundtrack (`music/` redirects here) */

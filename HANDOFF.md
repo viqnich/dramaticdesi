@@ -140,7 +140,7 @@ Images in emails: absolute `https://dramaticdesi.com/assets/…`.
 ### patron-update-5 (send now — media ready)
 
 - **Subject:** Photos and music from Khayali Doctor are here  
-- **Preview:** Full album · Highlights · Original soundtrack — relive the night  
+- **Preview:** Full album · Highlights · Soundtrack — relive the night  
 - **Buttons:** View photos → Listen to soundtrack → Show page  
 - Links: `/shows/khayali-doctor/photos/`, `/shows/khayali-doctor/music/`, archive page  
 - Soft Instagram/Facebook mention in body (not the main CTA stack)
