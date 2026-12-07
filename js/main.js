@@ -62,7 +62,7 @@
         .join("")}</ul>`;
     const blocks = [];
     if (Array.isArray(past.photosNight) && past.photosNight.length) {
-      blocks.push('<h3 class="archive__subhead">By the night</h3>');
+      blocks.push('<h3 class="archive__subhead">By act</h3>');
       blocks.push(linkList(past.photosNight));
     }
     if (Array.isArray(past.photosExtras) && past.photosExtras.length) {
