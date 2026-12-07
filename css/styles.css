@@ -514,13 +514,41 @@ a:hover {
 }
 
 .archive__meta {
-  margin: 0;
+  margin: 1.25rem 0 0;
   color: var(--ink);
 }
 
 .archive__poster {
   margin: 1.5rem 0 0;
-  max-width: 18rem;
+  max-width: 14rem;
+}
+
+.archive__media-links {
+  margin: 0.85rem 0 0;
+  font-weight: 500;
+}
+
+.archive__details {
+  margin: 1.25rem 0 0;
+}
+
+.archive__details summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--ink);
+  list-style-position: outside;
+}
+
+.archive__details summary:hover {
+  color: var(--crimson-deep);
+}
+
+.archive__details[open] summary {
+  margin-bottom: 1rem;
+}
+
+.archive__details .archive__booklet-page {
+  margin-top: 0;
 }
 
 .archive__poster img {

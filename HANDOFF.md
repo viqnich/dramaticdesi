@@ -45,15 +45,13 @@ Night was a **fully packed house** (internally ~454/477 tickets — **do not** p
 
 ### Archive sections (live order)
 
-1. Title + tagline  
-2. **When & where** — date, venue, poster  
-3. **Cast & crew** — booklet page **image** (as printed), not HTML lists  
-4. **Post-show reactions** — YouTube `Oib6QIX5sQo`  
-5. **Sponsors** — “Coming soon” placeholder until Sanjay provides names  
-6. **Program** — download full booklet PDF  
-7. **About the play** — synopsis + credit  
+1. Title + tagline + date/venue + poster  
+2. **Watch, listen & look** — reactions video, soundtrack + photo album links, act/extras lists  
+3. **Cast, crew & program** — PDF download; cast booklet page in a closed `<details>`  
+4. **Sponsors** — hidden until `past.sponsors` is set  
+5. **About the play** — synopsis + credit  
 
-**Agreed:** retweak archive when **photos** and **fuller show video** are ready. Also plan to post **show music** on social.
+**Agreed:** can retweak further when fuller show video lands.
 
 ---
 

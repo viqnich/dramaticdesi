@@ -37,13 +37,22 @@
   }
 
   const sponsorsEl = document.querySelector('[data-bind-html="sponsors"]');
+  const sponsorsSection = document.querySelector("[data-sponsors-section]");
   if (sponsorsEl && past) {
-    if (Array.isArray(past.sponsors) && past.sponsors.length) {
-      sponsorsEl.innerHTML = past.sponsors
-        .map((p) => `<p>${escapeHtml(p)}</p>`)
-        .join("");
-    } else if (typeof past.sponsors === "string" && past.sponsors) {
-      sponsorsEl.innerHTML = past.sponsors;
+    const hasSponsors =
+      (Array.isArray(past.sponsors) && past.sponsors.length) ||
+      (typeof past.sponsors === "string" && past.sponsors);
+    if (hasSponsors) {
+      if (Array.isArray(past.sponsors)) {
+        sponsorsEl.innerHTML = past.sponsors
+          .map((p) => `<p>${escapeHtml(p)}</p>`)
+          .join("");
+      } else {
+        sponsorsEl.innerHTML = past.sponsors;
+      }
+      if (sponsorsSection) sponsorsSection.hidden = false;
+    } else if (sponsorsSection) {
+      sponsorsSection.hidden = true;
     }
   }
 

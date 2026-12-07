@@ -63,43 +63,25 @@
           <p class="archive__tagline" data-bind="pastTagline">
             A Desi comedy that will ilaaj your soul.
           </p>
+          <p class="archive__meta">
+            <span data-bind="pastDate">November 13, 2026</span>
+            <span class="show__dot" aria-hidden="true">·</span>
+            <span data-bind="pastVenue"
+              >The Grand | Ritz Theater, Escondido</span
+            >
+          </p>
+          <figure class="archive__poster">
+            <img
+              src="../assets/khayali-doctor-flyer.png"
+              alt="Khayali Doctor poster — The Dramatic Desi"
+              width="793"
+              height="1032"
+              loading="lazy"
+            />
+          </figure>
 
           <div class="archive__section" data-reveal>
-            <h2>When &amp; where</h2>
-            <p class="archive__meta">
-              <span data-bind="pastDate">November 13, 2026</span>
-              <span class="show__dot" aria-hidden="true">·</span>
-              <span data-bind="pastVenue"
-                >The Grand | Ritz Theater, Escondido</span
-              >
-            </p>
-            <figure class="archive__poster">
-              <img
-                src="../assets/khayali-doctor-flyer.png"
-                alt="Khayali Doctor poster — The Dramatic Desi"
-                width="793"
-                height="1032"
-                loading="lazy"
-              />
-            </figure>
-          </div>
-
-          <div class="archive__section" data-reveal>
-            <h2>Cast &amp; crew</h2>
-            <figure class="archive__booklet-page">
-              <img
-                data-bind-cast-page
-                src="../assets/khayali-doctor-cast-crew.jpg"
-                alt="Khayali Doctor cast and crew credits from the program booklet"
-                width="2415"
-                height="3795"
-                loading="lazy"
-              />
-            </figure>
-          </div>
-
-          <div class="archive__section archive__video" data-reveal>
-            <h2 data-bind="videoTitle">Post-show reactions</h2>
+            <h2>Watch, listen &amp; look</h2>
             <div class="archive__video-frame">
               <iframe
                 data-bind-video-embed
@@ -110,81 +92,44 @@
                 loading="lazy"
               ></iframe>
             </div>
-            <p>
+            <p class="archive__media-links">
               <a
                 data-bind-video
                 href="https://youtu.be/Oib6QIX5sQo"
                 target="_blank"
                 rel="noopener noreferrer"
-                >Watch on YouTube</a
-              >
-            </p>
-          </div>
-
-          <div class="archive__section" data-reveal>
-            <h2>Photos</h2>
-            <p class="archive__program-lead">
-              Browse the night — full album first, or jump to a moment.
-            </p>
-            <p class="archive__program">
-              <a
-                class="btn btn--primary"
-                data-bind-photos
-                href="https://photos.app.goo.gl/f9ajQnp8G8wwkBQj6"
-                target="_blank"
-                rel="noopener noreferrer"
-                >View full album</a
-              >
-            </p>
-            <div data-bind-html="photos"></div>
-            <p class="archive__short-link">
-              Link:
-              <a href="khayali-doctor/photos/"
-                >dramaticdesi.com/shows/khayali-doctor/photos</a
+                >Reactions on YouTube</a
               >
               <span aria-hidden="true"> · </span>
-              <a href="../photos/">dramaticdesi.com/photos</a>
-              (latest)
-            </p>
-          </div>
-
-          <div class="archive__section" data-reveal>
-            <h2>Soundtrack</h2>
-            <p class="archive__program-lead">
-              Listen to the original theatre soundtrack on SoundCloud.
-            </p>
-            <p class="archive__program">
               <a
-                class="btn btn--primary"
                 data-bind-music
                 href="https://on.soundcloud.com/N6df3jBRh97wBOnuYy"
                 target="_blank"
                 rel="noopener noreferrer"
-                >Listen on SoundCloud</a
-              >
-            </p>
-            <p class="archive__short-link">
-              Link:
-              <a href="khayali-doctor/music/"
-                >dramaticdesi.com/shows/khayali-doctor/music</a
+                >Soundtrack</a
               >
               <span aria-hidden="true"> · </span>
-              <a href="../music/">dramaticdesi.com/music</a>
-              (latest)
+              <a
+                data-bind-photos
+                href="https://photos.app.goo.gl/f9ajQnp8G8wwkBQj6"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Full photo album</a
+              >
+            </p>
+            <div data-bind-html="photos"></div>
+            <p class="archive__short-link">
+              Short links:
+              <a href="khayali-doctor/photos/">…/photos</a>
+              <span aria-hidden="true"> · </span>
+              <a href="khayali-doctor/music/">…/music</a>
             </p>
           </div>
 
           <div class="archive__section" data-reveal>
-            <h2>Sponsors</h2>
-            <div data-bind-html="sponsors">
-              <p class="archive__sponsors-placeholder">Coming soon.</p>
-            </div>
-          </div>
-
-          <div class="archive__section" data-reveal>
-            <h2>Program</h2>
+            <h2>Cast, crew &amp; program</h2>
             <p class="archive__program-lead">
-              The full show booklet — cover, cast &amp; crew, notes, and more.
+              Credits from the show booklet, plus the full program download.
             </p>
             <p class="archive__program">
               <a
@@ -195,6 +140,29 @@
                 >Download full program (PDF)</a
               >
             </p>
+            <details class="archive__details">
+              <summary>View cast &amp; crew page</summary>
+              <figure class="archive__booklet-page">
+                <img
+                  data-bind-cast-page
+                  src="../assets/khayali-doctor-cast-crew.jpg"
+                  alt="Khayali Doctor cast and crew credits from the program booklet"
+                  width="2415"
+                  height="3795"
+                  loading="lazy"
+                />
+              </figure>
+            </details>
+          </div>
+
+          <div
+            class="archive__section"
+            data-reveal
+            data-sponsors-section
+            hidden
+          >
+            <h2>Sponsors</h2>
+            <div data-bind-html="sponsors"></div>
           </div>
 
           <div class="archive__section" data-reveal>
