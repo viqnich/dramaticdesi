@@ -47,6 +47,31 @@
     }
   }
 
+  const photosEl = document.querySelector('[data-bind-html="photos"]');
+  if (photosEl && past) {
+    const linkList = (items) =>
+      `<ul class="archive__photo-list">${items
+        .map(
+          (item) =>
+            `<li><a href="${escapeHtml(
+              item.url
+            )}" target="_blank" rel="noopener noreferrer">${escapeHtml(
+              item.label
+            )}</a></li>`
+        )
+        .join("")}</ul>`;
+    const blocks = [];
+    if (Array.isArray(past.photosNight) && past.photosNight.length) {
+      blocks.push('<h3 class="archive__subhead">By the night</h3>');
+      blocks.push(linkList(past.photosNight));
+    }
+    if (Array.isArray(past.photosExtras) && past.photosExtras.length) {
+      blocks.push('<h3 class="archive__subhead">Extras</h3>');
+      blocks.push(linkList(past.photosExtras));
+    }
+    photosEl.innerHTML = blocks.join("");
+  }
+
   const mailLinks = document.querySelectorAll("[data-bind-mailto]");
   mailLinks.forEach((mail) => {
     if (!group.email) return;
@@ -97,6 +122,14 @@
   document.querySelectorAll("[data-bind-music]").forEach((el) => {
     if (past && past.musicUrl) {
       el.setAttribute("href", past.musicUrl);
+      el.setAttribute("target", "_blank");
+      el.setAttribute("rel", "noopener noreferrer");
+    }
+  });
+
+  document.querySelectorAll("[data-bind-photos]").forEach((el) => {
+    if (past && past.photosUrl) {
+      el.setAttribute("href", past.photosUrl);
       el.setAttribute("target", "_blank");
       el.setAttribute("rel", "noopener noreferrer");
     }

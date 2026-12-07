@@ -48,6 +48,33 @@ window.DRAMATIC_DESI = {
     musicPath: "shows/khayali-doctor/music/",
     /** Short alias → latest soundtrack (`music/` redirects here) */
     musicShortPath: "music/",
+    /** Full Google Photos album */
+    photosUrl: "https://photos.app.goo.gl/f9ajQnp8G8wwkBQj6",
+    photosPath: "shows/khayali-doctor/photos/",
+    photosShortPath: "photos/",
+    /** Night in order — add Bow when URL is confirmed */
+    photosNight: [
+      {
+        label: "Pre-show",
+        url: "https://photos.app.goo.gl/x3TMxHzemKcEBpSt9",
+      },
+      { label: "Act 1", url: "https://photos.app.goo.gl/19D3i8DdN3quMbd48" },
+      { label: "Act 2", url: "https://photos.app.goo.gl/DfGXtnb3R6E1Ua3Y8" },
+      { label: "Act 3", url: "https://photos.app.goo.gl/gFUNcuMCVKKW1B7K6" },
+      { label: "Act 4", url: "https://photos.app.goo.gl/7aCbABPrsTEt2yPX9" },
+      { label: "Act 5", url: "https://photos.app.goo.gl/yiv666CtJPCuuW1j6" },
+      {
+        label: "Post-show",
+        url: "https://photos.app.goo.gl/nSWuQj1DZ3snDknP6",
+      },
+    ],
+    /** Smaller / specialty sets — add Press when URL is confirmed */
+    photosExtras: [
+      {
+        label: "Samples",
+        url: "https://photos.app.goo.gl/DyDr7KfRQE1yXbRY8",
+      },
+    ],
     /** Set to HTML string(s) when ready, e.g. ["Thank you to …"] */
     sponsors: null,
     year: 2026,

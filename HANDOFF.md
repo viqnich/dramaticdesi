@@ -146,18 +146,19 @@ Later: a **second** email when photos/video/music are actually posted.
 
 ## Pending / next work
 
-1. **Music album** — live on SoundCloud (no subdomain for now):
-   - Album: [Khayali Doctor (Original Theatre Soundtrack)](https://on.soundcloud.com/N6df3jBRh97wBOnuYy)
-   - **Distribute:** `https://dramaticdesi.com/shows/khayali-doctor/music/` → SoundCloud  
-     (`shows/khayali-doctor/music/index.html`)
-   - **Short alias:** `https://dramaticdesi.com/music/` → that per-show path (points at “latest”)
-   - Archive page: Soundtrack section + Listen button
-   - Optional later: Hover `music.dramaticdesi.com` → per-show path or `/music/`
-2. **Send** patron-update-4 via MailerLite if not already sent.
-3. **Sponsors** — names → `past.sponsors` in `content.js`; hide section until then (optional).  
-4. **Photos** on archive (and maybe home); may retweak section order.  
-5. **Show video** + post music on social; media follow-up email.  
-6. **Next production** — update `next` in `content.js` (+ tickets CTA if needed).  
+1. **Music** — SoundCloud (no subdomain):
+   - [Soundtrack](https://on.soundcloud.com/N6df3jBRh97wBOnuYy)
+   - **Distribute:** `https://dramaticdesi.com/shows/khayali-doctor/music/`
+   - Alias: `https://dramaticdesi.com/music/` → that path  
+2. **Photos** — Google Photos on archive (full + by night + extras):
+   - **Distribute:** `https://dramaticdesi.com/shows/khayali-doctor/photos/` → full album  
+   - Alias: `https://dramaticdesi.com/photos/`
+   - Data in `past.photosUrl` / `photosNight` / `photosExtras` in `content.js`
+   - Still need correct unique URLs for **Bow** and **Press** (omitted for now)  
+3. **Send** patron-update-4 via MailerLite if not already sent.  
+4. **Sponsors** — names → `past.sponsors` in `content.js`; hide section until then (optional).  
+5. **Show video** + media follow-up email when ready.  
+6. **Next production** — update `next` in `content.js` (+ tickets CTA if needed).
 
 ---
 
