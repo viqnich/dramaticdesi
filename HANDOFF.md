@@ -127,20 +127,23 @@ Paste full HTML. Keep `{$unsubscribe}` exactly.
 | `patron-update-2.html` | Logistics (doors, parking, food) | Yes |
 | `patron-update-2-showpass.*` | Showpass variant | Local only (optional) |
 | `patron-update-3.html` | Day-before guide | Yes (+ tiny uncommitted subject tweak) |
-| `patron-update-4.html` + `.txt` | **Post-show thank-you** | **Local only — commit** |
+| `patron-update-4.html` + `.txt` | Post-show thank-you | Yes |
+| `patron-update-5.html` + `.txt` | **Photos + soundtrack live** | Yes |
 
 Images in emails: absolute `https://dramaticdesi.com/assets/…`.
 
-### patron-update-4 (ready to send)
+### patron-update-4 (thank-you; may already be sent)
 
 - **Subject:** Thank you for making Khayali Doctor unforgettable  
-- **Preview:** A fully packed house · Follow us for photos, video & show music  
-- **Goals:** Thanks + packed house (no ticket counts) → reactions YouTube + soft show-page link → drive **Instagram/Facebook** for photos, video, **show music** → get involved (`info@dramaticdesi.com`) → next show tease  
-- **Buttons:** Follow Instagram, Follow Facebook, Get involved  
-- **Not in buttons:** archive / program PDF (soft “Show page” text link only next to reactions)  
-- **No** duplicate grey “Follow” footer block (removed on purpose)
+- Soft promise of photos/music; social follow CTAs  
 
-Later: a **second** email when photos/video/music are actually posted.
+### patron-update-5 (send now — media ready)
+
+- **Subject:** Photos and music from Khayali Doctor are here  
+- **Preview:** Full album · Highlights · Original soundtrack — relive the night  
+- **Buttons:** View photos → Listen to soundtrack → Show page  
+- Links: `/shows/khayali-doctor/photos/`, `/shows/khayali-doctor/music/`, archive page  
+- Soft Instagram/Facebook mention in body (not the main CTA stack)
 
 ---
 
@@ -154,7 +157,7 @@ Later: a **second** email when photos/video/music are actually posted.
    - **Distribute:** `https://dramaticdesi.com/shows/khayali-doctor/photos/` → full album  
    - Alias: `https://dramaticdesi.com/photos/`
    - Data in `past.photosUrl` / `photosNight` / `photosExtras` in `content.js`
-3. **Send** patron-update-4 via MailerLite if not already sent.  
+3. **Send** patron-update-5 via MailerLite (photos + music). Update-4 if not already sent.  
 4. **Sponsors** — names → `past.sponsors` in `content.js`; hide section until then (optional).  
 5. **Show video** + media follow-up email when ready.  
 6. **Next production** — update `next` in `content.js` (+ tickets CTA if needed).
