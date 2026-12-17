@@ -3,21 +3,21 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Dramatic Desi — Theatre &amp; Short Film</title>
+    <title>Dramatic Desi — Khayali Doctor encore</title>
     <meta
       name="description"
-      content="Unfiltered, Unapologetic, Unforgettable: Desi stories on stage and screen."
+      content="After a capacity crowd in San Diego — Khayali Doctor returns for one special encore in Orange County. Sunday, January 31, 2027 at The Lake Forest Performing Arts Center."
     />
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="Dramatic Desi" />
+    <meta property="og:title" content="Khayali Doctor — Encore | Dramatic Desi" />
     <meta
       property="og:description"
-      content="Unfiltered, Unapologetic, Unforgettable: Desi stories on stage and screen."
+      content="After playing to a capacity crowd in San Diego — one special encore performance in Orange County. Jan 31, 2027 · 4:00 PM · Lake Forest Performing Arts Center."
     />
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       property="og:image"
-      content="https://dramaticdesi.com/assets/dd-logo.png"
+      content="https://dramaticdesi.com/assets/khayali-doctor-encore-flyer.jpg"
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -46,7 +46,8 @@
         </span>
       </a>
       <nav class="nav" aria-label="Primary">
-        <a href="#shows">Shows</a>
+        <a href="#show">Encore</a>
+        <a href="#shows">Archive</a>
         <a href="#about">About</a>
       </nav>
     </header>
@@ -72,16 +73,66 @@
             </p>
           </div>
           <div class="hero__show" data-reveal data-reveal-delay="3">
-            <p class="hero__show-cue" data-bind="nextCue">Next production</p>
-            <p class="hero__show-title" data-bind="nextTitle">Coming soon</p>
+            <p class="hero__show-cue" data-bind="nextCue">Special encore</p>
+            <p class="hero__show-title" data-bind="nextTitle">Khayali Doctor</p>
             <p class="hero__show-blurb" data-bind="nextBlurb">
-              New stories are on the way. Follow us for the announcement.
+              After playing to a capacity crowd in San Diego — one special encore
+              performance in Orange County.
             </p>
             <div class="hero__actions">
-              <a class="btn btn--primary" href="#shows">Past shows</a>
-              <a class="btn btn--ghost" href="#about">Get involved</a>
+              <a class="btn btn--primary" href="#show">Encore details</a>
+              <a class="btn btn--ghost" data-bind-tickets href="#show"
+                >Get tickets</a
+              >
             </div>
           </div>
+        </div>
+      </section>
+
+      <section class="encore" id="show" aria-labelledby="encore-title">
+        <div class="encore__inner">
+          <p class="encore__eyebrow" data-bind="nextCue">Special encore</p>
+          <h2 id="encore-title" class="encore__title" data-bind="nextTitle">
+            Khayali Doctor
+          </h2>
+          <p class="encore__tagline" data-bind="nextTagline">
+            A Desi comedy that will ilaaj your soul.
+          </p>
+          <p class="encore__headline" data-bind="nextHeadline">
+            After playing to a capacity crowd in San Diego — one special encore
+            performance in Orange County.
+          </p>
+          <p class="encore__meta">
+            <span data-bind="nextDate">Sunday, January 31, 2027 · 4:00 PM</span>
+            <span class="show__dot" aria-hidden="true">·</span>
+            <span data-bind="nextVenue"
+              >The Lake Forest Performing Arts Center</span
+            >
+          </p>
+          <div class="encore__actions">
+            <a
+              class="btn btn--primary"
+              data-bind-tickets
+              href="mailto:info@dramaticdesi.com?subject=Khayali%20Doctor%20Orange%20County%20encore%20tickets"
+              >Get tickets</a
+            >
+            <a
+              class="btn btn--ghost-ink"
+              data-bind-archive
+              href="shows/khayali-doctor.html"
+              >San Diego archive</a
+            >
+          </div>
+          <figure class="encore__flyer">
+            <img
+              data-bind-encore-poster
+              src="assets/khayali-doctor-encore-flyer.jpg"
+              alt="Khayali Doctor encore flyer — Sunday, January 31 at The Lake Forest Performing Arts Center"
+              width="790"
+              height="1024"
+              loading="lazy"
+            />
+          </figure>
         </div>
       </section>
 
@@ -108,7 +159,7 @@
                 class="btn btn--primary"
                 data-bind-archive
                 href="shows/khayali-doctor.html"
-                >View show</a
+                >View archive</a
               >
               <a
                 class="btn btn--ghost-ink"
@@ -188,7 +239,7 @@
           <span>Dramatic Desi</span>
         </a>
         <span aria-hidden="true"> · </span>
-        <span data-bind="year">2026</span>
+        <span data-bind="year">2027</span>
       </p>
       <p class="site-footer__social">
         <a

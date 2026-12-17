@@ -13,11 +13,21 @@ window.DRAMATIC_DESI = {
     instagram: "https://www.instagram.com/dramaticdesicollective/",
     instagramHandle: "@dramaticdesicollective",
   },
-  /** Hero “next up” — update when the next title/date is set. */
+  /** Hero “next up” / featured encore — swap when tickets URL is set. */
   next: {
-    cue: "Next production",
-    title: "Coming soon",
-    blurb: "New stories are on the way. Follow us for the announcement.",
+    cue: "Special encore",
+    title: "Khayali Doctor",
+    tagline: "A Desi comedy that will ilaaj your soul.",
+    headline:
+      "After playing to a capacity crowd in San Diego — one special encore performance in Orange County.",
+    blurb:
+      "After playing to a capacity crowd in San Diego — one special encore performance in Orange County.",
+    dateLabel: "Sunday, January 31, 2027 · 4:00 PM",
+    venue: "The Lake Forest Performing Arts Center",
+    poster: "assets/khayali-doctor-encore-flyer.jpg",
+    /** Set Showpass (or other) URL when tickets go live */
+    ticketUrl: null,
+    ticketLabel: "Get tickets",
   },
   /** Most recent / archived production (homepage card + archive page). */
   past: {
@@ -25,7 +35,7 @@ window.DRAMATIC_DESI = {
     title: "Khayali Doctor",
     tagline: "A Desi comedy that will ilaaj your soul.",
     short:
-      "Khayali Doctor — a Desi comedy adapted from a Molière classic — played November 13, 2026 at The Grand | Ritz Theater, Escondido.",
+      "Khayali Doctor — a Desi comedy adapted from a Molière classic — played November 13, 2026 at The Grand | Ritz Theater, Escondido, with a special Orange County encore January 31, 2027.",
     synopsis: [
       "Meet Rasiklal Mehta — a man who has never met a symptom he didn't like. Convinced he's one sneeze away from the grave, obsessed with his pulse, his pills, and his own imagined mortality, Rasiklal has a plan for his daughter's future — one that has everything to do with keeping a doctor in the family, and nothing to do with love. She has other ideas.",
       "Behind the pill bottles and the daily doctor's visits, this house is running on secrets — some worn right on the sleeve, some buried a lot deeper. Everyone in this family thinks they know exactly who everyone else is. They don't. And by the time the truth comes out, at least one of them will wish they'd never gone looking for it.",

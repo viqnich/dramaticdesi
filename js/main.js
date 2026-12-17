@@ -11,7 +11,11 @@
     instagramHandle: group.instagramHandle,
     nextCue: next && next.cue,
     nextTitle: next && next.title,
+    nextTagline: next && next.tagline,
+    nextHeadline: next && next.headline,
     nextBlurb: next && next.blurb,
+    nextDate: next && next.dateLabel,
+    nextVenue: next && next.venue,
     pastPresenter: past && past.presenter,
     pastTitle: past && past.title,
     pastTagline: past && past.tagline,
@@ -19,7 +23,7 @@
     pastVenue: past && past.venue,
     pastCredit: past && past.credit,
     videoTitle: past && past.videoTitle,
-    year: String((past && past.year) || new Date().getFullYear()),
+    year: String(new Date().getFullYear()),
   };
 
   document.querySelectorAll("[data-bind]").forEach((el) => {
@@ -101,6 +105,31 @@
 
   document.querySelectorAll("[data-bind-archive]").forEach((el) => {
     if (past && past.archiveUrl) el.setAttribute("href", past.archiveUrl);
+  });
+
+  document.querySelectorAll("[data-bind-tickets]").forEach((el) => {
+    if (next && next.ticketUrl) {
+      el.setAttribute("href", next.ticketUrl);
+      el.setAttribute("target", "_blank");
+      el.setAttribute("rel", "noopener noreferrer");
+      if (next.ticketLabel) el.textContent = next.ticketLabel;
+    } else if (group.email) {
+      el.setAttribute(
+        "href",
+        `mailto:${group.email}?subject=${encodeURIComponent(
+          "Khayali Doctor Orange County encore tickets"
+        )}`
+      );
+      el.removeAttribute("target");
+      el.removeAttribute("rel");
+      el.textContent = "Ask about tickets";
+    }
+  });
+
+  document.querySelectorAll("[data-bind-encore-poster]").forEach((el) => {
+    if (next && next.poster) {
+      el.setAttribute("src", next.poster);
+    }
   });
 
   document.querySelectorAll("[data-bind-video]").forEach((el) => {

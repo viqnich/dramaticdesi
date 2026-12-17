@@ -33,15 +33,16 @@ Still **optional / local-only** unless wanted in history:
 
 ## Current product status
 
-**Khayali Doctor** played **November 13, 2026** at The Grand | Ritz Theater, Escondido.  
-Night was a **fully packed house** (internally ~454/477 tickets — **do not** put exact counts on site or in email). Site is in **post-show / archive** mode.
+**Khayali Doctor** San Diego run: **November 13, 2026**, The Grand | Ritz Theater, Escondido (capacity crowd).  
+**Encore:** **Sunday, January 31, 2027 · 4:00 PM**, The Lake Forest Performing Arts Center (Orange County).
 
 | Surface | State |
 |--------|--------|
-| Homepage hero | Brand-first + “Next production → Coming soon” |
-| Homepage shows | Past card → archive |
-| Archive | `shows/khayali-doctor.html` |
-| Tickets / Showpass | Not primary anymore |
+| Homepage hero | Brand-first + special encore cue |
+| Homepage `#show` | Encore details + flyer (`assets/khayali-doctor-encore-flyer.jpg`) |
+| Homepage shows | San Diego past card → archive |
+| Archive | `shows/khayali-doctor.html` + encore note linking home |
+| Tickets | `next.ticketUrl` in `content.js` — **null until Showpass/URL set** (buttons fall back to mailto) |
 
 ### Archive sections (live order)
 
@@ -70,7 +71,7 @@ Important `past` fields:
 | `programPdf` | `assets/khayali-doctor-program.pdf` (~5.6MB) |
 | `sponsors` | `null` → set to string array when ready; renders as `<p>`s |
 | `videoUrl` / `videoEmbed` / `videoTitle` | Reactions live; replace/add when longer video ready |
-| `next` | Keep “Coming soon” until next title/date |
+| `next` | Orange County encore fields + `ticketUrl` / `poster` |
 
 Source booklet (not in repo): `/Users/sanjay/Downloads/BDBooklet_Final.pdf` (~12 pages, ~11MB).  
 Regenerate compressed PDF / cast JPG with PyMuPDF (`fitz`) if needed — **do not** commit the raw 11MB file.
