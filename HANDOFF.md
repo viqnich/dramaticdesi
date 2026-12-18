@@ -42,7 +42,7 @@ Still **optional / local-only** unless wanted in history:
 | Homepage `#show` | Encore details + flyer (`assets/khayali-doctor-encore-flyer.jpg`) |
 | Homepage shows | San Diego past card → archive |
 | Archive | `shows/khayali-doctor.html` + encore note linking home |
-| Tickets | `next.ticketUrl` in `content.js` — **null until Showpass/URL set** (buttons fall back to mailto) |
+| Tickets | `next.ticketUrl` → https://dramaticdesi.ludus.com (no embed; link out) |
 
 ### Archive sections (live order)
 
