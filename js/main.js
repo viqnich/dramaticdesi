@@ -16,6 +16,8 @@
     nextBlurb: next && next.blurb,
     nextDate: next && next.dateLabel,
     nextVenue: next && next.venue,
+    nextVenueAddress: next && next.venueAddress,
+    nextParking: next && next.parking,
     pastPresenter: past && past.presenter,
     pastTitle: past && past.title,
     pastTagline: past && past.tagline,
@@ -129,6 +131,14 @@
   document.querySelectorAll("[data-bind-encore-poster]").forEach((el) => {
     if (next && next.poster) {
       el.setAttribute("src", next.poster);
+    }
+  });
+
+  document.querySelectorAll("[data-bind-venue-maps]").forEach((el) => {
+    if (next && next.venueMapsUrl) {
+      el.setAttribute("href", next.venueMapsUrl);
+      el.setAttribute("target", "_blank");
+      el.setAttribute("rel", "noopener noreferrer");
     }
   });
 

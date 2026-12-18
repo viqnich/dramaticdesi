@@ -24,6 +24,11 @@ window.DRAMATIC_DESI = {
       "After playing to a capacity crowd in San Diego — one special encore performance in Orange County.",
     dateLabel: "Sunday, January 31, 2027 · 4:00 PM",
     venue: "The Lake Forest Performing Arts Center",
+    venueAddress: "100 Civic Center Dr, Lake Forest, CA 92630",
+    venueMapsUrl:
+      "https://www.google.com/maps/dir/?api=1&destination=100+Civic+Center+Dr,+Lake+Forest,+CA+92630",
+    parking:
+      "Abundant onsite parking is available at the Civic Center.",
     poster: "assets/khayali-doctor-encore-flyer.jpg",
     /** Marketing short link → Ludus (`tickets/index.html`) */
     ticketPath: "tickets/",

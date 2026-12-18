@@ -449,6 +449,23 @@ a:hover {
   font-weight: 500;
 }
 
+.encore__venue-line {
+  margin: 0.55rem 0 0;
+  color: var(--ink-muted);
+  font-size: 0.98rem;
+}
+
+.encore__venue-line a {
+  font-weight: 600;
+  color: var(--crimson-deep);
+}
+
+.encore__parking {
+  margin: 0.65rem 0 0;
+  color: var(--ink);
+  font-size: 0.98rem;
+}
+
 .encore__about {
   margin: 1.75rem 0 0;
 }
