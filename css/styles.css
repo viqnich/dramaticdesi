@@ -449,6 +449,27 @@ a:hover {
   font-weight: 500;
 }
 
+.encore__about {
+  margin: 1.75rem 0 0;
+}
+
+.encore__about p {
+  margin: 0 0 1.1rem;
+  color: var(--ink-muted);
+  line-height: 1.65;
+}
+
+.encore__about p:last-child {
+  margin-bottom: 0;
+}
+
+.encore__credit {
+  margin: 1.15rem 0 0;
+  font-size: 0.92rem;
+  font-style: italic;
+  color: var(--ink-muted);
+}
+
 .encore__actions {
   display: flex;
   flex-wrap: wrap;
