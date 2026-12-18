@@ -509,6 +509,17 @@ a:hover {
   border-radius: 2px;
 }
 
+.encore__flyer-download {
+  margin: 0.85rem 0 0;
+  max-width: 22rem;
+  font-size: 0.95rem;
+}
+
+.encore__flyer-download a {
+  font-weight: 600;
+  color: var(--crimson-deep);
+}
+
 /* —— Past shows —— */
 .shows {
   background: var(--bg-deep);
