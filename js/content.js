@@ -25,9 +25,9 @@ window.DRAMATIC_DESI = {
     dateLabel: "Sunday, January 31, 2027 · 4:00 PM",
     venue: "The Lake Forest Performing Arts Center",
     poster: "assets/khayali-doctor-encore-flyer.jpg",
-    /** Marketing short link; redirects to Ludus */
+    /** Marketing short link → Ludus (`tickets/index.html`) */
     ticketPath: "tickets/",
-    ticketUrl: "https://dramaticdesi.ludus.com",
+    ticketUrl: "https://dramaticdesi.com/tickets/",
     ticketLabel: "Get tickets",
   },
   /** Most recent / archived production (homepage card + archive page). */
