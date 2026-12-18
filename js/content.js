@@ -27,8 +27,7 @@ window.DRAMATIC_DESI = {
     venueAddress: "100 Civic Center Dr, Lake Forest, CA 92630",
     venueMapsUrl:
       "https://www.google.com/maps/dir/?api=1&destination=100+Civic+Center+Dr,+Lake+Forest,+CA+92630",
-    parking:
-      "Abundant onsite parking is available at the Civic Center.",
+    parking: "Free onsite parking is available at the Civic Center.",
     poster: "assets/khayali-doctor-encore-flyer.jpg",
     /** Marketing short link → Ludus (`tickets/index.html`) */
     ticketPath: "tickets/",
