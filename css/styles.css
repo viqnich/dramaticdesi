@@ -468,6 +468,9 @@ a:hover {
 
 .encore__about {
   margin: 1.75rem 0 0;
+  padding: 1.5rem 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
 }
 
 .encore__about p {
